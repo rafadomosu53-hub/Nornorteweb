@@ -425,6 +425,17 @@
 
   /* ---------- PROCESS ---------- */
 
+  /* ---------- PRECIO ARRIBA (resumen) ---------- */
+  .precio-top{background:var(--bg-alt); padding:80px 0 56px;}
+  .precio-top .section-head{margin-bottom:22px;}
+  .precio-top .pt-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px; max-width:760px; margin:0 auto;}
+  .precio-top .pt-card{background:#fff; border:1.5px solid var(--accent); border-radius:var(--radius); padding:26px 28px; text-align:center;}
+  .precio-top .pt-label{font-size:0.95rem; font-weight:600; color:var(--accent); margin:0 0 6px;}
+  .precio-top .pt-cifra{font-size:2.4rem; font-weight:700; line-height:1.1; color:var(--text); margin:0;}
+  .precio-top .pt-cifra small{font-size:0.95rem; font-weight:500; color:var(--text-muted);}
+  .precio-top .pt-pie{font-size:0.88rem; color:var(--text-muted); margin:6px 0 0;}
+  @media (max-width:640px){.precio-top{padding:64px 0 40px;} .precio-top .pt-grid{grid-template-columns:1fr; gap:14px;} .precio-top .pt-cifra{font-size:2rem;}}
+
   /* ---------- PRICING ---------- */
   .pricing{background:var(--bg-alt); padding-top:60px;}
   .price-card{
@@ -750,37 +761,14 @@
   </div>
 </header>
 
-<section class="pricing" id="precios">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Precio</p>
-      <h2>Un precio claro, sin permanencia</h2>
-    </div>
-    <div class="price-card price-wide reveal">
-      <div class="price-main">
-        <h3>Nornorte: Google Maps + Tarjeta NFC</h3>
-        <div class="price-tag">78,50 € <small>+ IVA / mes</small></div>
-        <p class="price-setup" style="margin-top:-4px; color:var(--text-muted); font-size:0.9rem;">Desde el segundo mes</p>
-        <p class="price-setup"><b>319 €</b> + IVA de puesta en marcha, una sola vez</p>
-        <p class="desc">Plaza exclusiva en tu zona y lo hacemos todo nosotros. Sin permanencia: te das de baja cuando quieras.</p>
-      </div>
-      <ul class="price-features">
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> <strong>Exclusividad en tu zona y tipo de negocio</strong></li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> <strong>Análisis de oportunidad gratis: lo que estás perdiendo, en euros</strong></li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Una publicación por semana en tu ficha</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Escaneo de tu posición en 25 zonas, cada semana</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Respuesta a todas tus reseñas nuevas, y a las antiguas sin contestar al empezar</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Historial de reseñas: nota media y reseñas sin responder</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Comparación con tu competencia, cada semana</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Cada mes, si ChatGPT, Gemini y Perplexity te recomiendan</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> 1 tarjeta NFC incluida</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Llamada mensual para revisar resultados</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Cambios por correo: respondemos en 1 día laborable</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Tu propio panel e informe mensual</li>
-      </ul>
-    </div>
-    <p class="price-note">Precios sin IVA (21 %). No te prometemos lo que nadie puede prometer: el puesto en Google lo decide Google, y quien te garantice «salir el primero» no te está diciendo la verdad. Nosotros nos comprometemos con el trabajo y con medirlo con honestidad. Servicio para negocios y profesionales. <a href="/condiciones/">Condiciones del servicio</a>.</p>
+<section class="precio-top" id="precio">
+ <div class="wrap">
+  <div class="section-head reveal"><p class="eyebrow">Precio</p></div>
+  <div class="pt-grid reveal reveal-1">
+   <div class="pt-card"><p class="pt-label">Puesta en marcha</p><p class="pt-cifra">319 € <small>+ IVA</small></p><p class="pt-pie">Una sola vez</p></div>
+   <div class="pt-card"><p class="pt-label">Mensualidad</p><p class="pt-cifra">78,50 € <small>+ IVA / mes</small></p><p class="pt-pie">Desde el segundo mes</p></div>
   </div>
+ </div>
 </section>
 
 <section class="mk-ad" id="escaneo">
@@ -1067,9 +1055,36 @@
   </div>
 </section>
 
-<section class="pricing" id="puesta-en-marcha">
+<section class="pricing" id="precios">
   <div class="wrap">
-    <div class="arranque reveal" style="margin-top:0">
+    <div class="section-head reveal">
+      <p class="eyebrow">Precio</p>
+      <h2>Un precio claro, sin permanencia</h2>
+    </div>
+    <div class="price-card price-wide reveal">
+      <div class="price-main">
+        <h3>Nornorte: Google Maps + Tarjeta NFC</h3>
+        <div class="price-tag">78,50 € <small>+ IVA / mes</small></div>
+        <p class="price-setup" style="margin-top:-4px; color:var(--text-muted); font-size:0.9rem;">Desde el segundo mes</p>
+        <p class="price-setup"><b>319 €</b> + IVA de puesta en marcha, una sola vez</p>
+        <p class="desc">Plaza exclusiva en tu zona y lo hacemos todo nosotros. Sin permanencia: te das de baja cuando quieras.</p>
+      </div>
+      <ul class="price-features">
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> <strong>Exclusividad en tu zona y tipo de negocio</strong></li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> <strong>Análisis de oportunidad gratis: lo que estás perdiendo, en euros</strong></li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Una publicación por semana en tu ficha</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Escaneo de tu posición en 25 zonas, cada semana</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Respuesta a todas tus reseñas nuevas, y a las antiguas sin contestar al empezar</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Historial de reseñas: nota media y reseñas sin responder</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Comparación con tu competencia, cada semana</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Cada mes, si ChatGPT, Gemini y Perplexity te recomiendan</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> 1 tarjeta NFC incluida</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Llamada mensual para revisar resultados</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Cambios por correo: respondemos en 1 día laborable</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#123B8A" stroke-width="2.2" stroke-linecap="round"/></svg> Tu propio panel e informe mensual</li>
+      </ul>
+    </div>
+    <div class="arranque reveal">
       <h3>Por qué hay una puesta en marcha</h3>
       <p>El primer mes es el de más trabajo, y se nota desde la primera semana. Esto es lo que hacemos antes de empezar con el mantenimiento:</p>
       <ul>
@@ -1083,6 +1098,7 @@
       </ul>
       <p class="quedas"><b>Todo se queda en tu ficha aunque un día te vayas.</b> Desde el segundo mes pagas solo el mantenimiento: 78,50 € + IVA al mes. ¿Tienes un hotel o alojamiento? Mira <a href="/hoteles/" style="color:var(--accent); font-weight:600;">Nornorte Hoteles</a>, que incluye todo esto y una mini web para tus huéspedes.</p>
     </div>
+    <p class="price-note">Precios sin IVA (21 %). No te prometemos lo que nadie puede prometer: el puesto en Google lo decide Google, y quien te garantice «salir el primero» no te está diciendo la verdad. Nosotros nos comprometemos con el trabajo y con medirlo con honestidad. Servicio para negocios y profesionales. <a href="/condiciones/">Condiciones del servicio</a>.</p>
   </div>
 </section>
 
